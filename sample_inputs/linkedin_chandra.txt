@@ -1,0 +1,29 @@
+Chandra Shekhar
+Senior Backend Engineer at TCS
+Bangalore, Karnataka, India (IN)
+
+Contact Information:
+Email: chandra.shekhar@example.com
+Phone: +91 99999 88888
+LinkedIn: https://linkedin.com/in/chandrashekhar
+
+Experience:
+TCS
+Senior Backend Engineer
+June 2022 to Present (Bangalore, India)
+- Architected and built high-performance backend microservices in Java and Go.
+- Led migration of databases to AWS RDS PostgreSQL.
+
+Wipro
+Software Engineer
+January 2020 to May 2022 (Bangalore, India)
+- Developed REST APIs and microservices.
+- Optimized query latency for SQL databases.
+
+Education:
+IIT Madras
+Master of Technology (M.Tech) in Computer Science
+Graduated: 2020
+
+Skills:
+Java, Go, Kubernetes, AWS, SQL, Microservices, Systems Design

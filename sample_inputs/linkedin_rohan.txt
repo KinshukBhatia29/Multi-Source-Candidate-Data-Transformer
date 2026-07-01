@@ -1,0 +1,23 @@
+Rohan Gupta
+Data Scientist at Reliance Jio
+Mumbai, Maharashtra, India (IN)
+
+Contact Information:
+Email: rohan.gupta@example.com
+Phone: +91 82345 67890
+LinkedIn: https://linkedin.com/in/rohangupta
+
+Experience:
+Reliance Jio
+Data Scientist
+June 2021 to Present (Mumbai, India)
+- Developed machine learning recommendation engines.
+- Optimized query execution speeds for SQL analytical databases.
+
+Education:
+BITS Pilani
+Bachelor of Engineering (B.E.)
+Graduated: 2021
+
+Skills:
+Python, SQL, PyTorch, Machine Learning, Data Analytics

@@ -1,0 +1,10 @@
+Candidate Interview Notes
+Name: Aarav Sharma
+Email: aarav.sharma@example.com
+Phone contact: +91 90123-45678
+Location: Mumbai, India
+
+Aarav has about 7 years of industry experience. He has been at Meta since 2021-03 working as a Software Engineer (previously Intern). Before Meta, he worked at Yahoo as a Software Developer from 2019-01 to 2021-02.
+He has a solid background. Completed his BS in CS from BITS Pilani in 2018.
+Skills highlighted during call: React, Python, JavaScript, CSS, SQL.
+Overall, candidate seems very strong technically.

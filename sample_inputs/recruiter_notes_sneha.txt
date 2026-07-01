@@ -1,0 +1,10 @@
+Candidate Interview Notes
+Name: Sneha Reddy
+Email: sneha.reddy@example.com
+Phone contact: +91 91234 56789
+Location: Hyderabad, India
+
+Sneha is an active coder. She worked at Microsoft as a Software Engineer from 2022-01 to Present.
+She graduated with a BS in CS from IIT Hyderabad in 2021.
+Skills: C++, Java, Python, SQL.
+She is looking for roles in high scalability systems.

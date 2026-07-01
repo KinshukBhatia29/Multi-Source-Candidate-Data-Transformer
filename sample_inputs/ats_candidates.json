@@ -1,0 +1,29 @@
+[
+  {
+    "candidate_full_name": "Kinshuk Bhatia",
+    "contact_email": "kbhatia_be22@thapar.edu",
+    "contact_number": "+91 98765-43210",
+    "prev_employer": "Partnr Mobile",
+    "current_role": "Senior Lead Engineer",
+    "years_exp": 5.0,
+    "skills_list": [
+      "TypeScript",
+      "NodeJS",
+      "AWS",
+      "React Native"
+    ]
+  },
+  {
+    "candidate_full_name": "Priya Patel",
+    "contact_email": "priya.patel@example.com",
+    "contact_number": "+91 88888-77777",
+    "prev_employer": "Infosys",
+    "current_role": "Security Architect",
+    "years_exp": 8.0,
+    "skills_list": [
+      "Cybersecurity",
+      "Network Security",
+      "Cryptography"
+    ]
+  }
+]
